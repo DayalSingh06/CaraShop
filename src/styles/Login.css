@@ -1,0 +1,35 @@
+/* Gradient background with center alignment */
+.login-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364, #0074D9, #7FDBFF);
+}
+
+
+/* Form box styling */
+.login-box {
+    background-color: #ffffff;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Heading color */
+.login-heading {
+    color: #0074D9;
+    font-weight: bold;
+}
+
+
+
+/* Input styling */
+.login-box input.form-control {
+    border-radius: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+}

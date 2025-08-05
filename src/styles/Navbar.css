@@ -1,0 +1,34 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.nav {
+    margin: 0;
+    padding: 0;
+}
+
+.nav-item {
+    padding-left: 60px;
+}
+
+.navbar {
+    background-color: rgb(225, 228, 242);
+    padding: 0 40px 0 40px;
+}
+
+.nav-link {
+    color: rgb(8, 130, 122) !important;
+}
+
+.navbar-shadow {
+    box-shadow: 2px 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#search-box {
+    border-radius: 10px;
+}
+
+#search-btn {
+    border-radius: 10px;
+}

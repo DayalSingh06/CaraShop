@@ -1,0 +1,47 @@
+/* styles/Footer.css */
+
+.footer {
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    color: #fff;
+    margin-top: 50px;
+}
+
+.logo-text {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #ddd;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #fff;
+}
+
+.social-icons a {
+    color: #ddd;
+    font-size: 1.2rem;
+    margin-right: 10px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #00bcd4;
+}
+
+hr.border-light {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
